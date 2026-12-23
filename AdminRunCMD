@@ -1,0 +1,2 @@
+Run Administrator commond 
+Start-Process powershell -Verb RunAs -ArgumentList "-NoExit", "-Command", "cd '$PWD'; python win_net_suite.py"
