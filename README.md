@@ -25,8 +25,7 @@ Installation & Usage
 
 Option A: Run from Python Source
 
-1. Clone the repository:bash
-git clone https://github.com/kwameosei/network-monitor-script.git
+1. Clone the repository
 cd network-monitor-script
 Use code with caution.
 2. Install dependencies:bash
