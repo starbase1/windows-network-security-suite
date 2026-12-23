@@ -58,5 +58,20 @@ All logs are stored automatically in the ./network_logs/ directory:
 • firewall_auto_blocks.log: Audit trail of all manual and automated firewall actions.
 
 Disclaimer
-
 This tool modifies Windows Defender Firewall rules when blocking features are used. Always test with Dry-Run Mode first before deploying active auto-blocking on production systems.
+When an unapproved background process or suspicious remote IP opens a port on a Windows workstation, standard Task Manager and passive logs rarely catch it before lateral movement begins.
+I recently engineered Windows NetGuard Security & Monitoring Suite, a lightweight, zero-dependency native C binary built specifically for Windows 10/11 enterprise environments. Here is how it helps IT and SOC teams close that visibility gap immediately:
+• Real-Time Port-to-Process Mapping: Identifies the exact .exe and PID behind every open TCP/UDP port alongside live KB/s adapter bandwidth.
+• Sub-2-Second Automated IPS: Automatically blocks untrusted listening processes and blacklisted IPs in Windows Defender Firewall (with a safe Dry-Run mode for baseline tuning).
+• Role-Separated Binaries & Anti-Tamper Security: Ships as separate Local (read-only) and Admin (UAC-elevated) executables, protected by SHA-256 authentication and a 5-strike self-destruct lockout.
+• SIEM-Ready Telemetry: Exports daily rotating CSV snapshots for effortless Splunk, ELK, or QRadar ingestion.
+I have attached a 1-page technical overview with full architecture details and enterprise licensing options. Would you be open to a brief 10-minute walkthrough this week to see how it runs on a test endpoint?
+Best regards,
+Yash Girish Lad
+Software Developer & Cybersecurity Consultant
+ISO/IEC 27001:2022 Lead Auditor | Certified Web Applications Pentester
+Phone: +91 7057928998
+Email: yashglad@zohomail.in
+LinkedIn: https://www.linkedin.com/in/yash-g-203263210/
+
+
